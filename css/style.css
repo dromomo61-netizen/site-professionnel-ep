@@ -1,0 +1,617 @@
+
+/* Nouvelle palette officielle ÉPI */
+:root {
+    --bleu-principal: #164E63; /* Bleu pétrole */
+    --champagne: #E8D5B5; /* Champagne */
+    --ivoire: #FAF8F2; /* Blanc ivoire */
+    --charbon: #263238; /* Gris charbon */
+}
+
+/* Style général de toute la page */
+body {
+    font-family: Arial, sans-serif; /* Définit la police d'écriture */
+    background-color: var(--ivoire); /* Définit le fond ivoire */
+    color: var(--charbon); /* Définit la couleur du texte */
+    margin: 0; /* Supprime les marges extérieures */
+}
+
+/* Mise en forme du grand titre */
+h1 {
+    color: var(--bleu-principal); /* Donne la couleur bleu pétrole */
+    text-align: center; /* Centre le titre */
+}
+
+/* Mise en forme du paragraphe */
+p {
+    text-align: center; /* Centre le paragraphe */
+    font-size: 18px; /* Définit la taille du texte */
+}
+
+/* Mise en forme de l'en-tête */
+header {
+    background-color: var(--bleu-principal); /* Fond bleu pétrole */
+    color: white; /* Texte blanc */
+    padding: 20px; /* Ajoute de l'espace intérieur */
+    display: flex; /* Place le logo et le menu sur la même ligne */
+    justify-content: space-between; /* Éloigne le logo du menu */
+    align-items: center; /* Aligne les éléments verticalement */
+}
+
+/* Organisation du logo et du nom de l'école */
+.logo {
+    display: flex; /* Place le logo et le texte côte à côte */
+    align-items: center; /* Aligne les éléments verticalement */
+    gap: 12px; /* Espace entre le logo et le texte */
+}
+
+/* Taille et présentation du logo */
+.logo img {
+    width: 65px; /* Définit la largeur du logo */
+    height: 65px; /* Définit la hauteur du logo */
+    object-fit: contain; /* Conserve les proportions du logo */
+    background-color: white; /* Ajoute un fond blanc */
+    border-radius: 50%; /* Arrondit le fond du logo */
+}
+
+/* Titre ÉPI */
+.logo h2 {
+    margin: 0; /* Supprime les marges */
+    color: white; /* Met le titre en blanc */
+}
+
+/* Nom de l'établissement */
+.logo p {
+    margin: 5px 0 0 0; /* Ajoute un espace au-dessus */
+    color: white; /* Met le texte en blanc */
+    text-align: left; /* Aligne le texte à gauche */
+    font-size: 13px; /* Définit la taille du texte */
+}
+
+/* Suppression des puces de la liste */
+nav ul {
+    list-style: none; /* Supprime les petits points */
+    display: flex; /* Aligne les liens horizontalement */
+    gap: 25px; /* Espace entre les liens */
+}
+
+/* Style des liens du menu */
+nav a {
+    color: white; /* Donne une couleur blanche aux liens */
+    text-decoration: none; /* Supprime le soulignement */
+    font-weight: bold; /* Met les liens en gras */
+}
+
+/* Effet au passage de la souris */
+nav a:hover {
+    color: var(--champagne); /* Change la couleur en champagne */
+}
+
+/* Mise en forme du pied de page */
+footer {
+    background-color: var(--bleu-principal); /* Fond bleu pétrole */
+    color: white; /* Texte blanc */
+    text-align: center; /* Centre le texte */
+    padding: 15px; /* Ajoute de l'espace intérieur */
+}
+
+/* Mise en forme de la bannière d'accueil */
+.banniere {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../img/campus.jpg"); /* Ajoute l'image avec un voile sombre */
+    background-size: cover; /* Adapte l'image à toute la bannière */
+    background-position: center; /* Centre l'image */
+    background-repeat: no-repeat; /* Évite la répétition de l'image */
+    text-align: center; /* Centre les éléments */
+    padding: 100px 20px; /* Ajoute de l'espace intérieur */
+}
+
+/* Mise en forme du titre de la bannière */
+.banniere h1 {
+    color: white; /* Met le titre en blanc */
+    font-size: 40px; /* Agrandit le titre */
+}
+
+/* Mise en forme du texte de la bannière */
+.banniere p {
+    color: white; /* Met le texte en blanc */
+    font-size: 18px; /* Définit la taille du texte */
+}
+
+/* Conteneur des deux liens */
+.boutons {
+    margin-top: 30px; /* Ajoute un espace au-dessus */
+    display: flex; /* Aligne les liens horizontalement */
+    justify-content: center; /* Centre les liens */
+    gap: 20px; /* Espace entre les liens */
+}
+
+/* Style des liens de la bannière */
+.boutons a {
+    background-color: var(--champagne); /* Fond champagne */
+    color: var(--bleu-principal); /* Texte bleu pétrole */
+    padding: 12px 20px; /* Ajoute de l'espace autour du texte */
+    text-decoration: none; /* Supprime le soulignement */
+    border-radius: 5px; /* Arrondit les coins */
+    font-weight: bold; /* Met le texte en gras */
+}
+
+/* Effet au survol des boutons */
+.boutons a:hover {
+    background-color: white; /* Change le fond en blanc */
+}
+
+/* Mise en forme du titre de la page */
+main > h1 {
+    text-align: center; /* Centre le titre */
+    color: var(--bleu-principal); /* Couleur bleu pétrole */
+    margin-top: 30px; /* Espace au-dessus */
+    margin-bottom: 25px; /* Espace en dessous */
+}
+
+/* Mise en forme générale du tableau */
+table {
+    width: 90%; /* Donne une largeur de 90% */
+    margin: 30px auto; /* Centre le tableau */
+    border-collapse: collapse; /* Fusionne les bordures */
+    background-color: white; /* Fond blanc */
+}
+
+/* Mise en forme des cellules */
+th, td {
+    border: 1px solid var(--champagne); /* Bordure champagne */
+    padding: 15px; /* Espace dans les cellules */
+    text-align: center; /* Centre le contenu */
+    font-size: 16px; /* Taille du texte */
+}
+
+/* Mise en forme de la première ligne */
+th {
+    background-color: var(--bleu-principal); /* Fond bleu pétrole */
+    color: white; /* Texte blanc */
+    font-weight: bold; /* Met les titres en gras */
+}
+
+/* Couleur des lignes du tableau */
+td {
+    color: var(--charbon); /* Texte gris charbon */
+}
+
+/* Changement de couleur au survol des lignes */
+tr:hover {
+    background-color: var(--champagne); /* Fond champagne au survol */
+}
+
+/* Mise en forme de la description */
+.description {
+    text-align: center; /* Centre le texte */
+    margin: 30px; /* Ajoute un espace extérieur */
+    font-size: 18px; /* Taille du texte */
+    color: var(--charbon); /* Texte gris charbon */
+}
+
+/* Mise en forme du formulaire */
+form {
+    width: 60%; /* Définit la largeur du formulaire */
+    margin: 30px auto; /* Centre le formulaire */
+    padding: 25px; /* Ajoute un espace intérieur */
+    background-color: white; /* Fond blanc */
+    border: 1px solid var(--champagne); /* Bordure champagne */
+    border-radius: 10px; /* Arrondit les coins */
+}
+
+/* Mise en forme des étiquettes */
+form label {
+    display: block; /* Place chaque étiquette sur sa ligne */
+    margin-top: 15px; /* Ajoute un espace au-dessus */
+    font-weight: bold; /* Met le texte en gras */
+    color: var(--bleu-principal); /* Texte bleu pétrole */
+}
+
+/* Mise en forme des champs */
+form input, form select {
+    width: 100%; /* Utilise toute la largeur */
+    padding: 12px; /* Ajoute un espace intérieur */
+    margin-top: 8px; /* Ajoute un espace au-dessus */
+    border: 1px solid var(--champagne); /* Bordure champagne */
+    border-radius: 5px; /* Arrondit les coins */
+    box-sizing: border-box; /* Inclut le padding dans la largeur */
+}
+
+/* Mise en forme du bouton */
+form button {
+    width: 100%; /* Prend toute la largeur */
+    padding: 14px; /* Ajoute un espace intérieur */
+    margin-top: 25px; /* Ajoute un espace au-dessus */
+    background-color: var(--bleu-principal); /* Fond bleu pétrole */
+    color: white; /* Texte blanc */
+    border: none; /* Supprime la bordure */
+    border-radius: 5px; /* Arrondit les coins */
+    cursor: pointer; /* Change le curseur au survol */
+    font-weight: bold; /* Met le texte en gras */
+}
+
+/* Effet au passage de la souris */
+form button:hover {
+    background-color: var(--champagne); /* Fond champagne */
+    color: var(--bleu-principal); /* Texte bleu pétrole */
+}
+/* Nouveau style du pied de page */
+footer {
+    background-color: var(--ivoire); /* Fond ivoire */
+    color: var(--charbon); /* Texte gris charbon */
+    text-align: center; /* Centre le contenu */
+    padding: 35px 20px; /* Espace intérieur */
+    border-top: 3px solid var(--champagne); /* Ligne de séparation */
+}
+
+/* Titre du contact */
+footer h2 {
+    color: var(--bleu-principal); /* Titre bleu pétrole */
+    margin-bottom: 20px; /* Espace sous le titre */
+}
+
+/* Informations du contact */
+footer p {
+    color: var(--charbon); /* Texte gris charbon */
+    font-size: 15px; /* Taille du texte */
+    margin: 10px 0; /* Espace entre les lignes */
+}
+
+/* Copyright */
+footer .copyright {
+    border-top: 1px solid var(--champagne); /* Ligne de séparation */
+    padding-top: 15px; /* Espace au-dessus */
+    margin-top: 25px; /* Espace extérieur */
+    font-size: 13px; /* Texte plus petit */
+}
+
+/* Présentation de l'établissement */
+.presentation {
+    padding: 50px 10%; /* Ajoute de l'espace intérieur */
+    text-align: center; /* Centre le contenu */
+}
+
+/* Titres des nouvelles sections */
+.presentation h2,
+.avantages h2,
+.apercu-filieres h2,
+.appel-inscription h2 {
+    color: var(--bleu-principal); /* Couleur bleu pétrole */
+    margin-bottom: 20px; /* Espace sous le titre */
+}
+
+/* Paragraphes de présentation */
+.presentation p,
+.apercu-filieres > p {
+    max-width: 800px; /* Limite la largeur du texte */
+    margin: 0 auto; /* Centre le paragraphe */
+    line-height: 1.8; /* Aère les lignes */
+}
+
+/* Sections des avantages et des filières */
+.avantages,
+.apercu-filieres {
+    padding: 50px 8%; /* Ajoute de l'espace intérieur */
+    text-align: center; /* Centre le contenu */
+}
+
+/* Organisation des cartes */
+.cartes {
+    display: flex; /* Place les cartes côte à côte */
+    justify-content: center; /* Centre les cartes */
+    gap: 20px; /* Espace entre les cartes */
+    margin-top: 30px; /* Espace au-dessus */
+}
+
+/* Style de chaque carte */
+.carte {
+    background-color: white; /* Fond blanc */
+    padding: 25px; /* Espace intérieur */
+    border: 1px solid var(--champagne); /* Bordure champagne */
+    border-radius: 8px; /* Arrondit les coins */
+    flex: 1; /* Donne une largeur équilibrée */
+}
+
+/* Titres des cartes */
+.carte h3 {
+    color: var(--bleu-principal); /* Couleur bleu pétrole */
+}
+
+/* Textes des cartes */
+.carte p {
+    font-size: 15px; /* Taille du texte */
+    line-height: 1.6; /* Espace entre les lignes */
+}
+
+/* Lien vers toutes les filières */
+.lien-filieres {
+    display: inline-block; /* Permet d'ajouter des marges */
+    margin-top: 30px; /* Espace au-dessus */
+    padding: 12px 20px; /* Espace intérieur */
+    background-color: var(--bleu-principal); /* Fond bleu pétrole */
+    color: white; /* Texte blanc */
+    text-decoration: none; /* Supprime le soulignement */
+    border-radius: 5px; /* Arrondit les coins */
+}
+
+/* Section d'inscription */
+.appel-inscription {
+    background-color: var(--champagne); /* Fond champagne */
+    padding: 45px 20px; /* Espace intérieur */
+    text-align: center; /* Centre le contenu */
+}
+
+/* Bouton d'inscription */
+.appel-inscription a {
+    display: inline-block; /* Permet d'ajouter des marges */
+    margin-top: 15px; /* Espace au-dessus */
+    padding: 12px 22px; /* Espace intérieur */
+    background-color: var(--bleu-principal); /* Fond bleu pétrole */
+    color: white; /* Texte blanc */
+    text-decoration: none; /* Supprime le soulignement */
+    border-radius: 5px; /* Arrondit les coins */
+}
+/* Adaptation aux tablettes et téléphones */
+@media screen and (max-width: 768px) {
+
+    /* Organisation de l'en-tête */
+    header {
+        flex-direction: column; /* Place le logo au-dessus du menu */
+        gap: 20px; /* Espace entre les éléments */
+    }
+
+    /* Organisation du menu */
+    nav ul {
+        flex-wrap: wrap; /* Autorise le retour à la ligne */
+        justify-content: center; /* Centre les liens */
+        gap: 15px; /* Espace entre les liens */
+        padding: 0; /* Supprime le retrait */
+    }
+
+    /* Réduction de la bannière */
+    .banniere {
+        padding: 65px 15px; /* Réduit l'espace intérieur */
+    }
+
+    .banniere h1 {
+        font-size: 28px; /* Réduit le grand titre */
+    }
+
+    /* Organisation des boutons */
+    .boutons {
+        flex-direction: column; /* Place les boutons verticalement */
+        align-items: center; /* Centre les boutons */
+    }
+
+    /* Organisation des cartes */
+    .cartes {
+        flex-direction: column; /* Empile les cartes */
+    }
+
+    /* Réduction des espacements */
+    .presentation,
+    .avantages,
+    .apercu-filieres {
+        padding: 35px 20px; /* Réduit les marges intérieures */
+    }
+
+    /* Adaptation du formulaire */
+    form {
+        width: 85%; /* Réduit la largeur du formulaire */
+    }
+
+    /* Adaptation du tableau */
+    table {
+        width: 100%; /* Utilise toute la largeur disponible */
+        font-size: 13px; /* Réduit le texte */
+    }
+
+    th, td {
+        padding: 8px; /* Réduit l'espace des cellules */
+    }
+}
+
+/* Transition fluide pour les liens et les boutons */
+nav a,
+.boutons a,
+.lien-filieres,
+.appel-inscription a {
+    transition: 0.3s ease; /* Rend les changements progressifs */
+}
+
+/* Effet au survol des cartes */
+.carte {
+    transition: 0.3s ease; /* Prépare l'animation */
+}
+
+.carte:hover {
+    transform: translateY(-6px); /* Soulève légèrement la carte */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10); /* Ajoute une ombre */
+}
+
+/* Effet au survol du bouton des filières */
+.lien-filieres:hover {
+    background-color: var(--champagne); /* Change le fond */
+    color: var(--bleu-principal); /* Change le texte */
+}
+
+/* Effet au survol du bouton d'inscription */
+.appel-inscription a:hover {
+    background-color: white; /* Change le fond */
+    color: var(--bleu-principal); /* Change le texte */
+}
+
+/* Effet au survol des boutons de la bannière */
+.boutons a:hover {
+    transform: translateY(-3px); /* Soulève légèrement le bouton */
+}
+
+/* Effet au survol du menu */
+nav a:hover {
+    transition: 0.3s ease; /* Rend le changement fluide */
+}
+
+/* Introduction de la page des filières */
+.intro-filieres {
+    padding: 35px 20px; /* Ajoute de l'espace intérieur */
+    text-align: center; /* Centre le contenu */
+}
+
+/* Titre de l'introduction */
+.intro-filieres h1 {
+    margin-bottom: 15px; /* Espace sous le titre */
+}
+
+/* Texte de présentation */
+.intro-filieres p {
+    max-width: 750px; /* Limite la largeur du texte */
+    margin: 0 auto; /* Centre le paragraphe */
+    line-height: 1.7; /* Aère les lignes */
+}
+
+/* Section de description sous le tableau */
+.description-filieres {
+    background-color: white; /* Fond blanc */
+    padding: 40px 20px; /* Ajoute de l'espace intérieur */
+    margin: 35px auto; /* Centre la section */
+    width: 85%; /* Définit la largeur */
+    text-align: center; /* Centre le contenu */
+    border-left: 4px solid var(--champagne); /* Ajoute une bordure décorative */
+    border-radius: 5px; /* Arrondit les coins */
+}
+
+/* Titre de la description */
+.description-filieres h2 {
+    color: var(--bleu-principal); /* Couleur bleu pétrole */
+}
+
+/* Texte de la description */
+.description-filieres p {
+    line-height: 1.7; /* Aère les lignes */
+}
+
+/* Lien d'inscription */
+.description-filieres a {
+    display: inline-block; /* Permet d'ajouter des marges */
+    margin-top: 15px; /* Espace au-dessus */
+    padding: 12px 20px; /* Espace intérieur */
+    background-color: var(--bleu-principal); /* Fond bleu pétrole */
+    color: white; /* Texte blanc */
+    text-decoration: none; /* Supprime le soulignement */
+    border-radius: 5px; /* Arrondit les coins */
+    transition: 0.3s ease; /* Rend le changement fluide */
+}
+
+/* Effet au survol du lien */
+.description-filieres a:hover {
+    background-color: var(--champagne); /* Fond champagne */
+    color: var(--bleu-principal); /* Texte bleu pétrole */
+}
+
+/* Présentation de la page d'inscription */
+.intro-inscription {
+    text-align: center; /* Centre le contenu */
+    padding: 35px 20px; /* Ajoute de l'espace intérieur */
+}
+
+/* Titre de la page */
+.intro-inscription h1 {
+    color: var(--bleu-principal); /* Couleur bleu pétrole */
+}
+
+/* Texte de présentation */
+.intro-inscription p {
+    max-width: 750px; /* Limite la largeur du texte */
+    margin: 0 auto; /* Centre le paragraphe */
+    line-height: 1.7; /* Aère les lignes */
+}
+
+/* Formulaire d'inscription */
+.form-inscription {
+    max-width: 650px; /* Limite la largeur du formulaire */
+    width: 85%; /* Adapte la largeur */
+    margin: 20px auto 45px auto; /* Centre le formulaire */
+    padding: 30px; /* Ajoute de l'espace intérieur */
+    background-color: white; /* Fond blanc */
+    border: 1px solid var(--champagne); /* Bordure champagne */
+    border-radius: 10px; /* Arrondit les coins */
+    box-sizing: border-box; /* Évite les débordements */
+}
+
+/* Titres du formulaire */
+.form-inscription h2 {
+    color: var(--bleu-principal); /* Couleur bleu pétrole */
+    text-align: left; /* Aligne à gauche */
+    font-size: 21px; /* Taille du titre */
+    margin-bottom: 15px; /* Espace sous le titre */
+}
+
+/* Deuxième titre du formulaire */
+.form-inscription .titre-formation {
+    border-top: 1px solid var(--champagne); /* Sépare les sections */
+    padding-top: 25px; /* Espace au-dessus */
+    margin-top: 30px; /* Espace extérieur */
+}
+
+/* Note sur les champs obligatoires */
+.note-formulaire {
+    text-align: left; /* Aligne à gauche */
+    font-size: 13px; /* Réduit la taille */
+    color: gray; /* Texte gris */
+    margin-bottom: 20px; /* Espace sous la note */
+}
+
+/* Étiquettes du formulaire */
+.form-inscription label {
+    display: block; /* Place chaque étiquette sur sa ligne */
+    margin-top: 18px; /* Espace au-dessus */
+    color: var(--charbon); /* Couleur charbon */
+    font-weight: bold; /* Met en gras */
+}
+
+/* Champs de saisie */
+.form-inscription input,
+.form-inscription select {
+    width: 100%; /* Utilise toute la largeur */
+    padding: 13px; /* Ajoute de l'espace intérieur */
+    margin-top: 8px; /* Espace au-dessus */
+    border: 1px solid #cccccc; /* Bordure grise */
+    border-radius: 5px; /* Arrondit les coins */
+    box-sizing: border-box; /* Inclut les marges intérieures */
+    font-size: 15px; /* Taille du texte */
+}
+
+/* Effet lorsque l'utilisateur sélectionne un champ */
+.form-inscription input:focus,
+.form-inscription select:focus {
+    outline: none; /* Supprime le contour par défaut */
+    border: 1px solid var(--bleu-principal); /* Bordure bleu pétrole */
+}
+
+/* Bouton de soumission */
+.form-inscription button {
+    width: 100%; /* Utilise toute la largeur */
+    padding: 15px; /* Espace intérieur */
+    margin-top: 30px; /* Espace au-dessus */
+    background-color: var(--bleu-principal); /* Fond bleu pétrole */
+    color: white; /* Texte blanc */
+    border: none; /* Supprime la bordure */
+    border-radius: 5px; /* Arrondit les coins */
+    font-size: 16px; /* Taille du texte */
+    font-weight: bold; /* Met en gras */
+    cursor: pointer; /* Change le curseur */
+    transition: 0.3s ease; /* Transition fluide */
+}
+
+/* Effet au survol du bouton */
+.form-inscription button:hover {
+    background-color: var(--champagne); /* Fond champagne */
+    color: var(--bleu-principal); /* Texte bleu pétrole */
+}
+
+/* Note sous le bouton */
+.securite-formulaire {
+    text-align: center; /* Centre le texte */
+    font-size: 13px; /* Taille réduite */
+    color: gray; /* Couleur grise */
+    margin-top: 18px; /* Espace au-dessus */
+}
